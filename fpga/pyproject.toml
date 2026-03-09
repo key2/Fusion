@@ -1,0 +1,31 @@
+[project]
+name = "fusion-fpga"
+version = "0.1.0"
+description = "Fusion AHRS algorithm implemented in Amaranth HDL for FPGA"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = [
+    "amaranth>=0.5",
+    "amaranth-boards>=0.0.5",
+    "amaranth-fp @ file:///home/key2/Downloads/amaranth/amaranth-fp",
+    "imufusion>=1.2.11",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
+
+[tool.pdm]
+distribution = true
+
+[tool.pdm.dev-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]

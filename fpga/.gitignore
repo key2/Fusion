@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# PDM
+.pdm-python
+.pdm-build/
+.venv/
+pdm.lock
+
+# Simulation artifacts
+*.vcd
+*.gtkw
+*.vcd.hier
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
